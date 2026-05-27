@@ -1,0 +1,19 @@
+{
+	"extends": "@perritolauncher/ts-config/base",
+	"compilerOptions": {
+		"declaration": false,
+		"declarationMap": false,
+		"lib": ["ES2022"],
+		"types": ["bun-types"],
+		"rootDir": "./src",
+		"outDir": "./dist",
+		"paths": {
+			"@/*": ["./src/*"],
+			"@perritolauncher/*": [
+				"../../packages/*"
+			]
+		}
+	},
+	"include": ["src"],
+	"exclude": ["node_modules", "dist"]
+}

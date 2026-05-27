@@ -1,0 +1,10 @@
+{
+	"extends": "@perritolauncher/ts-config/base",
+	"compilerOptions": {
+		"types": ["bun-types"],
+		"paths": {
+			"@/*": ["../../apps/api/src/*"]
+		}
+	},
+	"include": ["./src/**/*"]
+}
