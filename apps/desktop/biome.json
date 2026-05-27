@@ -1,0 +1,16 @@
+{
+	"$schema": "https://biomejs.dev/schemas/2.4.15/schema.json",
+	"root": false,
+	"extends": [
+		"@perritolauncher/biome-config/base",
+		"@perritolauncher/biome-config/react-internal"
+	],
+	"files": {
+		"ignoreUnknown": false,
+		"includes": [
+			"**/src/**/*",
+			"**/index.html",
+			"**/vite.config.ts"
+		]
+	}
+}

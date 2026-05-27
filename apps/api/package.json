@@ -10,7 +10,8 @@
 		"dev": "bun run --watch src/index.ts",
 		"build": "bun build src/index.ts --outdir ./dist --target bun",
 		"check": "biome check . --write",
-		"check-types": "tsc --noEmit"
+		"check-types": "tsc --noEmit",
+		"start": "bun dist/index.js"
 	},
 	"dependencies": {
 		"@elysiajs/cors": "^1.4.2",

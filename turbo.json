@@ -14,10 +14,18 @@
 				"dist/**"
 			]
 		},
+		"check": {
+			"dependsOn": ["^build"]
+		},
 		"check-types": {
 			"dependsOn": ["^check-types"]
 		},
 		"dev": {
+			"cache": false,
+			"persistent": true
+		},
+		"start": {
+			"dependsOn": ["build"],
 			"cache": false,
 			"persistent": true
 		}

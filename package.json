@@ -1,16 +1,5 @@
 {
 	"name": "perritolauncher",
-	"devDependencies": {
-		"@biomejs/biome": "2.4.15",
-		"@commitlint/cli": "^21.0.1",
-		"@commitlint/config-conventional": "^21.0.1",
-		"@perritolauncher/biome-config": "*",
-		"@perritolauncher/ts-config": "*",
-		"lefthook": "^2.1.6",
-		"prettier": "^3.8.3",
-		"turbo": "^2.9.14",
-		"typescript": "6.0.3"
-	},
 	"engines": {
 		"node": ">=18"
 	},
@@ -19,6 +8,7 @@
 	"scripts": {
 		"build": "turbo run build",
 		"dev": "turbo run dev",
+		"start": "turbo run start",
 		"check": "biome check . --write",
 		"check-types": "turbo run check-types",
 		"clean": "bun run clean:turbo && bun run clean:dist",
@@ -30,5 +20,16 @@
 	"workspaces": [
 		"apps/*",
 		"packages/*"
-	]
+	],
+	"devDependencies": {
+		"@biomejs/biome": "2.4.15",
+		"@commitlint/cli": "^21.0.1",
+		"@commitlint/config-conventional": "^21.0.1",
+		"@perritolauncher/biome-config": "*",
+		"@perritolauncher/ts-config": "*",
+		"lefthook": "^2.1.6",
+		"prettier": "^3.8.3",
+		"turbo": "^2.9.14",
+		"typescript": "6.0.3"
+	}
 }
