@@ -1,0 +1,3 @@
+{
+	"extends": "@perritolauncher/ts-config/base"
+}
